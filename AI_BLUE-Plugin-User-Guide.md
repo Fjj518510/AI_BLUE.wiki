@@ -1,7 +1,6 @@
 # AI_BLUE Plugin User Guide
 
-![AI_BLUE Logo](Resources/Icon128.png)
-
+![alt](url)
 ## Table of Contents
 
 - [Introduction](#introduction)
